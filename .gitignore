@@ -1,0 +1,5 @@
+.env
+.auth-state.json
+node_modules/
+.playwright-cli/
+.DS_Store

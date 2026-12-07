@@ -1,0 +1,14 @@
+{
+  "name": "outlook-cli",
+  "version": "1.0.0",
+  "description": "Send emails via Outlook Web by driving your real Chrome through the Playwright extension",
+  "main": "send.js",
+  "scripts": {
+    "send": "node send.js",
+    "inbox": "node inbox.js",
+    "read": "node read.js",
+    "search": "node search.js",
+    "auth": "node auth.js"
+  },
+  "license": "MIT"
+}
